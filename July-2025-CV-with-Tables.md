@@ -89,18 +89,27 @@
 <!-- Education section with degrees -->
 <section>
 <h2>Education</h2>
-<ol>
-<li>
-<strong>Florida State University</strong><br>
-Master of Library & Information Science<br>
-<em>Honors: FSU Graduate Grant Recipient</em>
-</li>
-<li>
-<strong>State University of New York: Empire State College</strong><br>
-Bachelor of Arts in Gender Studies<br>
-<em>Honors: Dean’s List, NSCS</em>
-</li>
-</ol>
+<table>
+<thead>
+<tr>
+<th>Institution</th>
+<th>Degree</th>
+<th>Honors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Florida State University</strong></td>
+<td>Master of Library & Information Science</td>
+<td><em>FSU Graduate Grant Recipient</em></td>
+</tr>
+<tr>
+<td><strong>State University of New York: Empire State College</strong></td>
+<td>Bachelor of Arts in Gender Studies</td>
+<td><em>Dean’s List, NSCS</em></td>
+</tr>
+</tbody>
+</table>
 </section>
 <!-- Skills section -->
 <section>
